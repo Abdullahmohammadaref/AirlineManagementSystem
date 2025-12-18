@@ -1,0 +1,4 @@
+0,Germany,German,0,0;1
+1,Spain,Spanish,3,2
+2,France,French,2,3
+3,Turkey,Turkish,4,4

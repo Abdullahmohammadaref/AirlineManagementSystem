@@ -1,0 +1,2 @@
+0,John,Doe,2001-05-24,+4973456937,JohnDoe375@gmail.com,C3JJ4789L,0,0
+1,Jane,Smith,1994-06-21,+4978340547,Jane9284@hotmail.com,AA1234567,1,1

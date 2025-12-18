@@ -1,0 +1,4 @@
+1,BER,Berlin Brandenburg Airport,1
+2,FRA,Frankfurt airport,0
+3,MAD,Adolfo Suarez Madrid-Barajas Airport,2
+4,IST,Istanbul airport,4
